@@ -1,5 +1,5 @@
 export type Documents = {
   id: string;
   title: string;
-  s3Key: string;
+  s3Keyy: string;
 };

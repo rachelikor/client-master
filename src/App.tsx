@@ -71,7 +71,7 @@ function App() {
     setLoading(false);
   };
   return (
-    <div style={{ padding: 40 }}>
+    <div style={{ padding: 400 }}>
       <h1>DocBox</h1>
       <h2 style={{ backgroundColor: "lightgray" }}> יום נעים, אפשר להתחיל לעלות מסכמכים</h2>
       <input
